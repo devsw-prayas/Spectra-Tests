@@ -4,7 +4,7 @@ header = tests/sync-parkhandle-wait-wake-round-trip/SyncPrimitivesParkHandleWait
 adapter = Hades::Runtime::NullDeviceAdapter
 chrono = Hades::Runtime::Chrono::SteadyClockChronoPoint
 hash = Hades::Runtime::FnvChainHashAccumulator
-extra_link_dir = C:/StormWeaver/Development/Graphics Programming/SpectraRenderer/common/Corium
+extra_link_dir = ../../../common/Corium
 extra_link_target = Corium
 
 [SemaphoreAcquireReleaseUnparksWaiter]
@@ -12,7 +12,7 @@ header = tests/semaphore-acquire-release-unparks-waiter/SemaphoreAcquireReleaseU
 adapter = Hades::Runtime::NullDeviceAdapter
 chrono = Hades::Runtime::Chrono::SteadyClockChronoPoint
 hash = Hades::Runtime::FnvChainHashAccumulator
-extra_link_dir = C:/StormWeaver/Development/Graphics Programming/SpectraRenderer/common/Corium
+extra_link_dir = ../../../common/Corium
 extra_link_target = Corium
 
 [CyclicBarrierAwaitReleasesAllParties]
@@ -20,7 +20,7 @@ header = tests/cyclicbarrier-await-releases-all-parties/CyclicBarrierAwaitReleas
 adapter = Hades::Runtime::NullDeviceAdapter
 chrono = Hades::Runtime::Chrono::SteadyClockChronoPoint
 hash = Hades::Runtime::FnvChainHashAccumulator
-extra_link_dir = C:/StormWeaver/Development/Graphics Programming/SpectraRenderer/common/Corium
+extra_link_dir = ../../../common/Corium
 extra_link_target = Corium
 
 [AtomicFetchAdd32AccumulatesAcrossThreads]
@@ -28,7 +28,7 @@ header = tests/atomicfetchadd32-accumulates-across-threads/AtomicFetchAdd32Accum
 adapter = Hades::Runtime::NullDeviceAdapter
 chrono = Hades::Runtime::Chrono::SteadyClockChronoPoint
 hash = Hades::Runtime::FnvChainHashAccumulator
-extra_link_dir = C:/StormWeaver/Development/Graphics Programming/SpectraRenderer/common/Corium
+extra_link_dir = ../../../common/Corium
 extra_link_target = Corium
 
 [AtomicFetchAdd64AccumulatesAcrossThreads]
@@ -36,7 +36,7 @@ header = tests/atomicfetchadd64-accumulates-across-threads/AtomicFetchAdd64Accum
 adapter = Hades::Runtime::NullDeviceAdapter
 chrono = Hades::Runtime::Chrono::SteadyClockChronoPoint
 hash = Hades::Runtime::FnvChainHashAccumulator
-extra_link_dir = C:/StormWeaver/Development/Graphics Programming/SpectraRenderer/common/Corium
+extra_link_dir = ../../../common/Corium
 extra_link_target = Corium
 
 [MemoryInternalInitRespectsRequestedNodeCount]
@@ -44,7 +44,7 @@ header = tests/memory-internal-init-respects-requested-node-count/MemoryInternal
 adapter = Hades::Runtime::NullDeviceAdapter
 chrono = Hades::Runtime::Chrono::SteadyClockChronoPoint
 hash = Hades::Runtime::FnvChainHashAccumulator
-extra_link_dir = C:/StormWeaver/Development/Graphics Programming/SpectraRenderer/common/Corium
+extra_link_dir = ../../../common/Corium
 extra_link_target = Corium
 
 [AllocatorRegistryInitRegistryReturnsFalseOnReinit]
@@ -52,7 +52,7 @@ header = tests/allocatorregistry-initregistry-returns-false-on-reinit/AllocatorR
 adapter = Hades::Runtime::NullDeviceAdapter
 chrono = Hades::Runtime::Chrono::SteadyClockChronoPoint
 hash = Hades::Runtime::FnvChainHashAccumulator
-extra_link_dir = C:/StormWeaver/Development/Graphics Programming/SpectraRenderer/common/Corium
+extra_link_dir = ../../../common/Corium
 extra_link_target = Corium
 
 [DefaultThreadFactoryCreateAndStartLaunchesRealThread]
@@ -60,7 +60,7 @@ header = tests/defaultthreadfactory-createandstart-launches-real-thread/DefaultT
 adapter = Hades::Runtime::NullDeviceAdapter
 chrono = Hades::Runtime::Chrono::SteadyClockChronoPoint
 hash = Hades::Runtime::FnvChainHashAccumulator
-extra_link_dir = C:/StormWeaver/Development/Graphics Programming/SpectraRenderer/common/Corium
+extra_link_dir = ../../../common/Corium
 extra_link_target = Corium
 
 [AThreadFactoryCreateAndStartIsReusableAcrossCalls]
@@ -68,7 +68,7 @@ header = tests/athreadfactory-createandstart-is-reusable-across-calls/AThreadFac
 adapter = Hades::Runtime::NullDeviceAdapter
 chrono = Hades::Runtime::Chrono::SteadyClockChronoPoint
 hash = Hades::Runtime::FnvChainHashAccumulator
-extra_link_dir = C:/StormWeaver/Development/Graphics Programming/SpectraRenderer/common/Corium
+extra_link_dir = ../../../common/Corium
 extra_link_target = Corium
 
 [NativeThreadCreateThreadRequiresValidatedDescriptor]
@@ -76,7 +76,7 @@ header = tests/nativethread-createthread-requires-validated-descriptor/NativeThr
 adapter = Hades::Runtime::NullDeviceAdapter
 chrono = Hades::Runtime::Chrono::SteadyClockChronoPoint
 hash = Hades::Runtime::FnvChainHashAccumulator
-extra_link_dir = C:/StormWeaver/Development/Graphics Programming/SpectraRenderer/common/Corium
+extra_link_dir = ../../../common/Corium
 extra_link_target = Corium
 
 [CountDownLatchAwaitReleasesAfterZero]
@@ -84,7 +84,7 @@ header = tests/countdownlatch-await-releases-after-zero/CountDownLatchAwaitRelea
 adapter = Hades::Runtime::NullDeviceAdapter
 chrono = Hades::Runtime::Chrono::SteadyClockChronoPoint
 hash = Hades::Runtime::FnvChainHashAccumulator
-extra_link_dir = C:/StormWeaver/Development/Graphics Programming/SpectraRenderer/common/Corium
+extra_link_dir = ../../../common/Corium
 extra_link_target = Corium
 
 [CountDownLatchGetCountDecrementsPerCall]
@@ -92,7 +92,7 @@ header = tests/countdownlatch-getcount-decrements-per-call/CountDownLatchGetCoun
 adapter = Hades::Runtime::NullDeviceAdapter
 chrono = Hades::Runtime::Chrono::SteadyClockChronoPoint
 hash = Hades::Runtime::FnvChainHashAccumulator
-extra_link_dir = C:/StormWeaver/Development/Graphics Programming/SpectraRenderer/common/Corium
+extra_link_dir = ../../../common/Corium
 extra_link_target = Corium
 
 [CountDownLatchTimedAwaitExpiresBeforeCountDown]
@@ -100,7 +100,7 @@ header = tests/countdownlatch-timed-await-expires-before-countdown/CountDownLatc
 adapter = Hades::Runtime::NullDeviceAdapter
 chrono = Hades::Runtime::Chrono::SteadyClockChronoPoint
 hash = Hades::Runtime::FnvChainHashAccumulator
-extra_link_dir = C:/StormWeaver/Development/Graphics Programming/SpectraRenderer/common/Corium
+extra_link_dir = ../../../common/Corium
 extra_link_target = Corium
 
 [CyclicBarrierResetUnblocksWaitersAsBroken]
@@ -108,7 +108,7 @@ header = tests/cyclicbarrier-reset-unblocks-waiters-as-broken/CyclicBarrierReset
 adapter = Hades::Runtime::NullDeviceAdapter
 chrono = Hades::Runtime::Chrono::SteadyClockChronoPoint
 hash = Hades::Runtime::FnvChainHashAccumulator
-extra_link_dir = C:/StormWeaver/Development/Graphics Programming/SpectraRenderer/common/Corium
+extra_link_dir = ../../../common/Corium
 extra_link_target = Corium
 
 [CyclicBarrierGetNumberWaitingTracksArrivals]
@@ -116,7 +116,7 @@ header = tests/cyclicbarrier-getnumberwaiting-tracks-arrivals/CyclicBarrierGetNu
 adapter = Hades::Runtime::NullDeviceAdapter
 chrono = Hades::Runtime::Chrono::SteadyClockChronoPoint
 hash = Hades::Runtime::FnvChainHashAccumulator
-extra_link_dir = C:/StormWeaver/Development/Graphics Programming/SpectraRenderer/common/Corium
+extra_link_dir = ../../../common/Corium
 extra_link_target = Corium
 
 [CyclicBarrierGetPartiesReflectsConstructorArg]
@@ -124,7 +124,7 @@ header = tests/cyclicbarrier-getparties-reflects-constructor-arg/CyclicBarrierGe
 adapter = Hades::Runtime::NullDeviceAdapter
 chrono = Hades::Runtime::Chrono::SteadyClockChronoPoint
 hash = Hades::Runtime::FnvChainHashAccumulator
-extra_link_dir = C:/StormWeaver/Development/Graphics Programming/SpectraRenderer/common/Corium
+extra_link_dir = ../../../common/Corium
 extra_link_target = Corium
 
 [SemaphoreTryAcquireTimesOutWhenExhausted]
@@ -132,7 +132,7 @@ header = tests/semaphore-tryacquire-times-out-when-exhausted/SemaphoreTryAcquire
 adapter = Hades::Runtime::NullDeviceAdapter
 chrono = Hades::Runtime::Chrono::SteadyClockChronoPoint
 hash = Hades::Runtime::FnvChainHashAccumulator
-extra_link_dir = C:/StormWeaver/Development/Graphics Programming/SpectraRenderer/common/Corium
+extra_link_dir = ../../../common/Corium
 extra_link_target = Corium
 
 [SemaphoreAvailablePermitsTracksAcquireRelease]
@@ -140,7 +140,7 @@ header = tests/semaphore-availablepermits-tracks-acquire-release/SemaphoreAvaila
 adapter = Hades::Runtime::NullDeviceAdapter
 chrono = Hades::Runtime::Chrono::SteadyClockChronoPoint
 hash = Hades::Runtime::FnvChainHashAccumulator
-extra_link_dir = C:/StormWeaver/Development/Graphics Programming/SpectraRenderer/common/Corium
+extra_link_dir = ../../../common/Corium
 extra_link_target = Corium
 
 [SemaphoreTryAcquireSucceedsWhenPermitsAvailable]
@@ -148,7 +148,7 @@ header = tests/semaphore-tryacquire-succeeds-when-permits-available/SemaphoreTry
 adapter = Hades::Runtime::NullDeviceAdapter
 chrono = Hades::Runtime::Chrono::SteadyClockChronoPoint
 hash = Hades::Runtime::FnvChainHashAccumulator
-extra_link_dir = C:/StormWeaver/Development/Graphics Programming/SpectraRenderer/common/Corium
+extra_link_dir = ../../../common/Corium
 extra_link_target = Corium
 
 [CriticalSectionTryLockFailsWhileHeldByOtherThread]
@@ -156,7 +156,7 @@ header = tests/criticalsection-trylock-fails-while-held-by-other-thread/Critical
 adapter = Hades::Runtime::NullDeviceAdapter
 chrono = Hades::Runtime::Chrono::SteadyClockChronoPoint
 hash = Hades::Runtime::FnvChainHashAccumulator
-extra_link_dir = C:/StormWeaver/Development/Graphics Programming/SpectraRenderer/common/Corium
+extra_link_dir = ../../../common/Corium
 extra_link_target = Corium
 
 [CriticalSectionIsRecursiveOnSameThread]
@@ -164,7 +164,7 @@ header = tests/criticalsection-is-recursive-on-same-thread/CriticalSectionIsRecu
 adapter = Hades::Runtime::NullDeviceAdapter
 chrono = Hades::Runtime::Chrono::SteadyClockChronoPoint
 hash = Hades::Runtime::FnvChainHashAccumulator
-extra_link_dir = C:/StormWeaver/Development/Graphics Programming/SpectraRenderer/common/Corium
+extra_link_dir = ../../../common/Corium
 extra_link_target = Corium
 
 [ReentrantLockHoldCountIncrementsOnReentry]
@@ -172,7 +172,7 @@ header = tests/reentrantlock-holdcount-increments-on-reentry/ReentrantLockHoldCo
 adapter = Hades::Runtime::NullDeviceAdapter
 chrono = Hades::Runtime::Chrono::SteadyClockChronoPoint
 hash = Hades::Runtime::FnvChainHashAccumulator
-extra_link_dir = C:/StormWeaver/Development/Graphics Programming/SpectraRenderer/common/Corium
+extra_link_dir = ../../../common/Corium
 extra_link_target = Corium
 
 [ReentrantLockTryLockTimedFailsWhenHeldByOtherThread]
@@ -180,7 +180,7 @@ header = tests/reentrantlock-trylock-timed-fails-when-held-by-other-thread/Reent
 adapter = Hades::Runtime::NullDeviceAdapter
 chrono = Hades::Runtime::Chrono::SteadyClockChronoPoint
 hash = Hades::Runtime::FnvChainHashAccumulator
-extra_link_dir = C:/StormWeaver/Development/Graphics Programming/SpectraRenderer/common/Corium
+extra_link_dir = ../../../common/Corium
 extra_link_target = Corium
 
 [ReadWriteLockAllowsConcurrentReaders]
@@ -188,7 +188,7 @@ header = tests/readwritelock-allows-concurrent-readers/ReadWriteLockAllowsConcur
 adapter = Hades::Runtime::NullDeviceAdapter
 chrono = Hades::Runtime::Chrono::SteadyClockChronoPoint
 hash = Hades::Runtime::FnvChainHashAccumulator
-extra_link_dir = C:/StormWeaver/Development/Graphics Programming/SpectraRenderer/common/Corium
+extra_link_dir = ../../../common/Corium
 extra_link_target = Corium
 
 [ReadWriteLockWriterExcludesReaders]
@@ -196,7 +196,7 @@ header = tests/readwritelock-writer-excludes-readers/ReadWriteLockWriterExcludes
 adapter = Hades::Runtime::NullDeviceAdapter
 chrono = Hades::Runtime::Chrono::SteadyClockChronoPoint
 hash = Hades::Runtime::FnvChainHashAccumulator
-extra_link_dir = C:/StormWeaver/Development/Graphics Programming/SpectraRenderer/common/Corium
+extra_link_dir = ../../../common/Corium
 extra_link_target = Corium
 
 [ReadWriteLockWriterExcludesWriters]
@@ -204,7 +204,7 @@ header = tests/readwritelock-writer-excludes-writers/ReadWriteLockWriterExcludes
 adapter = Hades::Runtime::NullDeviceAdapter
 chrono = Hades::Runtime::Chrono::SteadyClockChronoPoint
 hash = Hades::Runtime::FnvChainHashAccumulator
-extra_link_dir = C:/StormWeaver/Development/Graphics Programming/SpectraRenderer/common/Corium
+extra_link_dir = ../../../common/Corium
 extra_link_target = Corium
 
 [StampedLockValidateSucceedsWithNoInterveningWriter]
@@ -212,7 +212,7 @@ header = tests/stampedlock-validate-succeeds-with-no-intervening-writer/StampedL
 adapter = Hades::Runtime::NullDeviceAdapter
 chrono = Hades::Runtime::Chrono::SteadyClockChronoPoint
 hash = Hades::Runtime::FnvChainHashAccumulator
-extra_link_dir = C:/StormWeaver/Development/Graphics Programming/SpectraRenderer/common/Corium
+extra_link_dir = ../../../common/Corium
 extra_link_target = Corium
 
 [StampedLockValidateFailsAfterInterveningWrite]
@@ -220,7 +220,7 @@ header = tests/stampedlock-validate-fails-after-intervening-write/StampedLockVal
 adapter = Hades::Runtime::NullDeviceAdapter
 chrono = Hades::Runtime::Chrono::SteadyClockChronoPoint
 hash = Hades::Runtime::FnvChainHashAccumulator
-extra_link_dir = C:/StormWeaver/Development/Graphics Programming/SpectraRenderer/common/Corium
+extra_link_dir = ../../../common/Corium
 extra_link_target = Corium
 
 [StampedLockTryConvertToWriteLockSucceedsWhenUncontended]
@@ -228,7 +228,7 @@ header = tests/stampedlock-tryconverttowritelock-succeeds-when-uncontended/Stamp
 adapter = Hades::Runtime::NullDeviceAdapter
 chrono = Hades::Runtime::Chrono::SteadyClockChronoPoint
 hash = Hades::Runtime::FnvChainHashAccumulator
-extra_link_dir = C:/StormWeaver/Development/Graphics Programming/SpectraRenderer/common/Corium
+extra_link_dir = ../../../common/Corium
 extra_link_target = Corium
 
 [PhaserArriveAndAwaitAdvanceIncrementsPhase]
@@ -236,7 +236,7 @@ header = tests/phaser-arriveandawaitadvance-increments-phase/PhaserArriveAndAwai
 adapter = Hades::Runtime::NullDeviceAdapter
 chrono = Hades::Runtime::Chrono::SteadyClockChronoPoint
 hash = Hades::Runtime::FnvChainHashAccumulator
-extra_link_dir = C:/StormWeaver/Development/Graphics Programming/SpectraRenderer/common/Corium
+extra_link_dir = ../../../common/Corium
 extra_link_target = Corium
 
 [PhaserRegisterIncreasesRegisteredParties]
@@ -244,7 +244,7 @@ header = tests/phaser-register-increases-registered-parties/PhaserRegisterIncrea
 adapter = Hades::Runtime::NullDeviceAdapter
 chrono = Hades::Runtime::Chrono::SteadyClockChronoPoint
 hash = Hades::Runtime::FnvChainHashAccumulator
-extra_link_dir = C:/StormWeaver/Development/Graphics Programming/SpectraRenderer/common/Corium
+extra_link_dir = ../../../common/Corium
 extra_link_target = Corium
 
 [PhaserChildAdvancePropagatesToParent]
@@ -252,7 +252,7 @@ header = tests/phaser-child-advance-propagates-to-parent/PhaserChildAdvancePropa
 adapter = Hades::Runtime::NullDeviceAdapter
 chrono = Hades::Runtime::Chrono::SteadyClockChronoPoint
 hash = Hades::Runtime::FnvChainHashAccumulator
-extra_link_dir = C:/StormWeaver/Development/Graphics Programming/SpectraRenderer/common/Corium
+extra_link_dir = ../../../common/Corium
 extra_link_target = Corium
 
 [PhaserForceTerminationSetsIsTerminated]
@@ -260,7 +260,7 @@ header = tests/phaser-forcetermination-sets-isterminated/PhaserForceTerminationS
 adapter = Hades::Runtime::NullDeviceAdapter
 chrono = Hades::Runtime::Chrono::SteadyClockChronoPoint
 hash = Hades::Runtime::FnvChainHashAccumulator
-extra_link_dir = C:/StormWeaver/Development/Graphics Programming/SpectraRenderer/common/Corium
+extra_link_dir = ../../../common/Corium
 extra_link_target = Corium
 
 [ConditionSignalWakesSingleAwaitingThread]
@@ -268,7 +268,7 @@ header = tests/condition-signal-wakes-single-awaiting-thread/ConditionSignalWake
 adapter = Hades::Runtime::NullDeviceAdapter
 chrono = Hades::Runtime::Chrono::SteadyClockChronoPoint
 hash = Hades::Runtime::FnvChainHashAccumulator
-extra_link_dir = C:/StormWeaver/Development/Graphics Programming/SpectraRenderer/common/Corium
+extra_link_dir = ../../../common/Corium
 extra_link_target = Corium
 
 [ConditionTimedAwaitExpiresWithoutSignal]
@@ -276,7 +276,7 @@ header = tests/condition-timed-await-expires-without-signal/ConditionTimedAwaitE
 adapter = Hades::Runtime::NullDeviceAdapter
 chrono = Hades::Runtime::Chrono::SteadyClockChronoPoint
 hash = Hades::Runtime::FnvChainHashAccumulator
-extra_link_dir = C:/StormWeaver/Development/Graphics Programming/SpectraRenderer/common/Corium
+extra_link_dir = ../../../common/Corium
 extra_link_target = Corium
 
 [ExchangerTwoPartyExchangeSwapsValues]
@@ -284,7 +284,7 @@ header = tests/exchanger-two-party-exchange-swaps-values/ExchangerTwoPartyExchan
 adapter = Hades::Runtime::NullDeviceAdapter
 chrono = Hades::Runtime::Chrono::SteadyClockChronoPoint
 hash = Hades::Runtime::FnvChainHashAccumulator
-extra_link_dir = C:/StormWeaver/Development/Graphics Programming/SpectraRenderer/common/Corium
+extra_link_dir = ../../../common/Corium
 extra_link_target = Corium
 
 [ExchangerTimedExchangeTimesOutWithNoPartner]
@@ -292,7 +292,7 @@ header = tests/exchanger-timed-exchange-times-out-with-no-partner/ExchangerTimed
 adapter = Hades::Runtime::NullDeviceAdapter
 chrono = Hades::Runtime::Chrono::SteadyClockChronoPoint
 hash = Hades::Runtime::FnvChainHashAccumulator
-extra_link_dir = C:/StormWeaver/Development/Graphics Programming/SpectraRenderer/common/Corium
+extra_link_dir = ../../../common/Corium
 extra_link_target = Corium
 
 [ExchangerHighContentionThroughput]
@@ -300,7 +300,7 @@ header = tests/exchanger-high-contention-throughput/ExchangerHighContentionThrou
 adapter = Hades::Runtime::NullDeviceAdapter
 chrono = Hades::Runtime::Chrono::SteadyClockChronoPoint
 hash = Hades::Runtime::FnvChainHashAccumulator
-extra_link_dir = C:/StormWeaver/Development/Graphics Programming/SpectraRenderer/common/Corium
+extra_link_dir = ../../../common/Corium
 extra_link_target = Corium
 
 [MonotonicClockNowIsNonDecreasing]
@@ -308,7 +308,7 @@ header = tests/monotonicclock-now-is-non-decreasing/MonotonicClockNowIsNonDecrea
 adapter = Hades::Runtime::NullDeviceAdapter
 chrono = Hades::Runtime::Chrono::SteadyClockChronoPoint
 hash = Hades::Runtime::FnvChainHashAccumulator
-extra_link_dir = C:/StormWeaver/Development/Graphics Programming/SpectraRenderer/common/Corium
+extra_link_dir = ../../../common/Corium
 extra_link_target = Corium
 
 [IntervalArithmeticAddSubtractRoundTrips]
@@ -316,7 +316,7 @@ header = tests/interval-arithmetic-add-subtract-round-trips/IntervalArithmeticAd
 adapter = Hades::Runtime::NullDeviceAdapter
 chrono = Hades::Runtime::Chrono::SteadyClockChronoPoint
 hash = Hades::Runtime::FnvChainHashAccumulator
-extra_link_dir = C:/StormWeaver/Development/Graphics Programming/SpectraRenderer/common/Corium
+extra_link_dir = ../../../common/Corium
 extra_link_target = Corium
 
 [IntervalConversionsMatchNanosecondBasis]
@@ -324,7 +324,7 @@ header = tests/interval-conversions-match-nanosecond-basis/IntervalConversionsMa
 adapter = Hades::Runtime::NullDeviceAdapter
 chrono = Hades::Runtime::Chrono::SteadyClockChronoPoint
 hash = Hades::Runtime::FnvChainHashAccumulator
-extra_link_dir = C:/StormWeaver/Development/Graphics Programming/SpectraRenderer/common/Corium
+extra_link_dir = ../../../common/Corium
 extra_link_target = Corium
 
 [ChronoUDLsProduceExpectedNanosecondCounts]
@@ -332,7 +332,7 @@ header = tests/chrono-udls-produce-expected-nanosecond-counts/ChronoUDLsProduceE
 adapter = Hades::Runtime::NullDeviceAdapter
 chrono = Hades::Runtime::Chrono::SteadyClockChronoPoint
 hash = Hades::Runtime::FnvChainHashAccumulator
-extra_link_dir = C:/StormWeaver/Development/Graphics Programming/SpectraRenderer/common/Corium
+extra_link_dir = ../../../common/Corium
 extra_link_target = Corium
 
 [ChronoUntilProducesFutureDeadline]
@@ -340,7 +340,7 @@ header = tests/chrono-until-produces-future-deadline/ChronoUntilProducesFutureDe
 adapter = Hades::Runtime::NullDeviceAdapter
 chrono = Hades::Runtime::Chrono::SteadyClockChronoPoint
 hash = Hades::Runtime::FnvChainHashAccumulator
-extra_link_dir = C:/StormWeaver/Development/Graphics Programming/SpectraRenderer/common/Corium
+extra_link_dir = ../../../common/Corium
 extra_link_target = Corium
 
 [InstantIsExpiredTrueForPastDeadline]
@@ -348,7 +348,7 @@ header = tests/instant-isexpired-true-for-past-deadline/InstantIsExpiredTrueForP
 adapter = Hades::Runtime::NullDeviceAdapter
 chrono = Hades::Runtime::Chrono::SteadyClockChronoPoint
 hash = Hades::Runtime::FnvChainHashAccumulator
-extra_link_dir = C:/StormWeaver/Development/Graphics Programming/SpectraRenderer/common/Corium
+extra_link_dir = ../../../common/Corium
 extra_link_target = Corium
 
 [BumpAllocatorAllocateImplAdvancesWatermark]
@@ -356,7 +356,7 @@ header = tests/bumpallocator-allocateimpl-advances-watermark/BumpAllocatorAlloca
 adapter = Hades::Runtime::NullDeviceAdapter
 chrono = Hades::Runtime::Chrono::SteadyClockChronoPoint
 hash = Hades::Runtime::FnvChainHashAccumulator
-extra_link_dir = C:/StormWeaver/Development/Graphics Programming/SpectraRenderer/common/Corium
+extra_link_dir = ../../../common/Corium
 extra_link_target = Corium
 
 [BumpAllocatorDeallocateImplResetsBumpToZero]
@@ -364,7 +364,7 @@ header = tests/bumpallocator-deallocateimpl-resets-bump-to-zero/BumpAllocatorDea
 adapter = Hades::Runtime::NullDeviceAdapter
 chrono = Hades::Runtime::Chrono::SteadyClockChronoPoint
 hash = Hades::Runtime::FnvChainHashAccumulator
-extra_link_dir = C:/StormWeaver/Development/Graphics Programming/SpectraRenderer/common/Corium
+extra_link_dir = ../../../common/Corium
 extra_link_target = Corium
 
 [GeneralAllocatorAllocateDeallocateRoundTrip]
@@ -372,7 +372,7 @@ header = tests/generalallocator-allocate-deallocate-round-trip/GeneralAllocatorA
 adapter = Hades::Runtime::NullDeviceAdapter
 chrono = Hades::Runtime::Chrono::SteadyClockChronoPoint
 hash = Hades::Runtime::FnvChainHashAccumulator
-extra_link_dir = C:/StormWeaver/Development/Graphics Programming/SpectraRenderer/common/Corium
+extra_link_dir = ../../../common/Corium
 extra_link_target = Corium
 
 [GeneralAllocatorAllocateHonorsRequestedAlignment]
@@ -380,7 +380,7 @@ header = tests/generalallocator-allocate-honors-requested-alignment/GeneralAlloc
 adapter = Hades::Runtime::NullDeviceAdapter
 chrono = Hades::Runtime::Chrono::SteadyClockChronoPoint
 hash = Hades::Runtime::FnvChainHashAccumulator
-extra_link_dir = C:/StormWeaver/Development/Graphics Programming/SpectraRenderer/common/Corium
+extra_link_dir = ../../../common/Corium
 extra_link_target = Corium
 
 [GeneralAllocatorCursorRewindReclaimsMostRecentBlock]
@@ -388,7 +388,7 @@ header = tests/generalallocator-cursor-rewind-reclaims-most-recent-block/General
 adapter = Hades::Runtime::NullDeviceAdapter
 chrono = Hades::Runtime::Chrono::SteadyClockChronoPoint
 hash = Hades::Runtime::FnvChainHashAccumulator
-extra_link_dir = C:/StormWeaver/Development/Graphics Programming/SpectraRenderer/common/Corium
+extra_link_dir = ../../../common/Corium
 extra_link_target = Corium
 
 [AllocatorRegistryPerNodeGeneralAllocatorIsUsable]
@@ -396,7 +396,7 @@ header = tests/allocatorregistry-per-node-generalallocator-is-usable/AllocatorRe
 adapter = Hades::Runtime::NullDeviceAdapter
 chrono = Hades::Runtime::Chrono::SteadyClockChronoPoint
 hash = Hades::Runtime::FnvChainHashAccumulator
-extra_link_dir = C:/StormWeaver/Development/Graphics Programming/SpectraRenderer/common/Corium
+extra_link_dir = ../../../common/Corium
 extra_link_target = Corium
 
 [GeneralAllocatorAllocateDeallocateThroughput]
@@ -404,7 +404,7 @@ header = tests/generalallocator-allocate-deallocate-throughput/GeneralAllocatorA
 adapter = Hades::Runtime::NullDeviceAdapter
 chrono = Hades::Runtime::Chrono::SteadyClockChronoPoint
 hash = Hades::Runtime::FnvChainHashAccumulator
-extra_link_dir = C:/StormWeaver/Development/Graphics Programming/SpectraRenderer/common/Corium
+extra_link_dir = ../../../common/Corium
 extra_link_target = Corium
 
 [AffinityFactoryCreateAndStartLaunchesThreadOnRequestedNode]
@@ -412,7 +412,7 @@ header = tests/affinityfactory-createandstart-launches-thread-on-requested-node/
 adapter = Hades::Runtime::NullDeviceAdapter
 chrono = Hades::Runtime::Chrono::SteadyClockChronoPoint
 hash = Hades::Runtime::FnvChainHashAccumulator
-extra_link_dir = C:/StormWeaver/Development/Graphics Programming/SpectraRenderer/common/Corium
+extra_link_dir = ../../../common/Corium
 extra_link_target = Corium
 
 [PriorityFactoryCreateAndStartAppliesRequestedPriority]
@@ -420,7 +420,7 @@ header = tests/priorityfactory-createandstart-applies-requested-priority/Priorit
 adapter = Hades::Runtime::NullDeviceAdapter
 chrono = Hades::Runtime::Chrono::SteadyClockChronoPoint
 hash = Hades::Runtime::FnvChainHashAccumulator
-extra_link_dir = C:/StormWeaver/Development/Graphics Programming/SpectraRenderer/common/Corium
+extra_link_dir = ../../../common/Corium
 extra_link_target = Corium
 
 [NativeThreadIsAliveTrueImmediatelyAfterCreate]
@@ -428,7 +428,7 @@ header = tests/nativethread-isalive-true-immediately-after-create/NativeThreadIs
 adapter = Hades::Runtime::NullDeviceAdapter
 chrono = Hades::Runtime::Chrono::SteadyClockChronoPoint
 hash = Hades::Runtime::FnvChainHashAccumulator
-extra_link_dir = C:/StormWeaver/Development/Graphics Programming/SpectraRenderer/common/Corium
+extra_link_dir = ../../../common/Corium
 extra_link_target = Corium
 
 [NativeThreadJoinThreadWaitsForCompletion]
@@ -436,7 +436,7 @@ header = tests/nativethread-jointhread-waits-for-completion/NativeThreadJoinThre
 adapter = Hades::Runtime::NullDeviceAdapter
 chrono = Hades::Runtime::Chrono::SteadyClockChronoPoint
 hash = Hades::Runtime::FnvChainHashAccumulator
-extra_link_dir = C:/StormWeaver/Development/Graphics Programming/SpectraRenderer/common/Corium
+extra_link_dir = ../../../common/Corium
 extra_link_target = Corium
 
 [AffinityFactoryRejectsMaskOutsideNodeInDebug]
@@ -444,7 +444,7 @@ header = tests/affinityfactory-rejects-mask-outside-node-in-debug/AffinityFactor
 adapter = Hades::Runtime::NullDeviceAdapter
 chrono = Hades::Runtime::Chrono::SteadyClockChronoPoint
 hash = Hades::Runtime::FnvChainHashAccumulator
-extra_link_dir = C:/StormWeaver/Development/Graphics Programming/SpectraRenderer/common/Corium
+extra_link_dir = ../../../common/Corium
 extra_link_target = Corium
 
 
@@ -453,5 +453,5 @@ header = tests/framestackdesc-validate-enforces-provenance-rules/FrameStackDescV
 adapter = Hades::Runtime::NullDeviceAdapter
 chrono = Hades::Runtime::Chrono::SteadyClockChronoPoint
 hash = Hades::Runtime::FnvChainHashAccumulator
-extra_link_dir = C:/StormWeaver/Development/Graphics Programming/SpectraRenderer/common/Corium
+extra_link_dir = ../../../common/Corium
 extra_link_target = Corium
