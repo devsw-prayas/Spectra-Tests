@@ -173,3 +173,43 @@ kind = "correctness"
 id = "iterable-iterator-guard-versions-and-refuses-temporaries"
 fixture = "TestFixture35"
 kind = "correctness"
+
+[[test]]
+id = "core-elem-ops-relocate-shift-copy-destroy-both-paths"
+fixture = "TestFixture36"
+kind = "correctness"
+
+[[test]]
+id = "core-allocator-ref-shares-and-forwards"
+fixture = "TestFixture37"
+kind = "correctness"
+
+[[test]]
+id = "deque-window-plan-always-makes-room"
+fixture = "TestFixture38"
+kind = "correctness"
+
+[[test]]
+id = "deque-unbounded-matches-std-deque-with-failures"
+fixture = "TestFixture39"
+kind = "correctness"
+
+[[test]]
+id = "deque-unbounded-self-push-reserve-shrink-clone-move"
+fixture = "TestFixture40"
+kind = "correctness"
+
+[[test]]
+id = "deque-ring-matches-std-deque-and-never-moves"
+fixture = "TestFixture41"
+kind = "correctness"
+
+[[test]]
+id = "deque-block-matches-std-deque-and-keeps-addresses"
+fixture = "TestFixture42"
+kind = "correctness"
+
+[[test]]
+id = "deque-stack-and-queue-over-every-deque-owned-and-viewed"
+fixture = "TestFixture43"
+kind = "correctness"
