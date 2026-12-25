@@ -213,3 +213,23 @@ kind = "correctness"
 id = "deque-stack-and-queue-over-every-deque-owned-and-viewed"
 fixture = "TestFixture43"
 kind = "correctness"
+
+[[test]]
+id = "ring-spsc-single-thread-full-empty-wrap-objects-alloc-failure"
+fixture = "TestFixture44"
+kind = "correctness"
+
+[[test]]
+id = "ring-mpmc-single-thread-full-empty-wrap-objects-alloc-failure"
+fixture = "TestFixture45"
+kind = "correctness"
+
+[[test]]
+id = "ring-spsc-stress-every-value-once-in-order"
+fixture = "TestFixture46"
+kind = "correctness"
+
+[[test]]
+id = "ring-mpmc-stress-every-value-once-per-producer-order"
+fixture = "TestFixture47"
+kind = "correctness"
